@@ -233,8 +233,8 @@
 var CONTACTS = [
     {
       label: "Email",
-      href: "mailto:thisisumam.dev@gmail.com",
-      note: "thisisumam.dev@gmail.com",
+      href: "mailto:thisisummam.dev@gmail.com",
+      note: "thisisummam.dev@gmail.com",
     },
     { label: "GitHub", href: "https://github.com/Ummam19", note: "github.com/Ummam19" },
   ];
