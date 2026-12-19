@@ -236,7 +236,7 @@ var CONTACTS = [
       href: "mailto:thisisummam.dev@gmail.com",
       note: "thisisummam.dev@gmail.com",
     },
-    { label: "GitHub", href: "https://github.com/Ummam19", note: "github.com/Ummam19" },
+    { label: "GitHub", href: "https://github.com/thisisummam", note: "github.com/thisisummam" },
   ];
 
   var prog = ["programming", "programming projects", "pemrograman", "code"];
@@ -697,7 +697,7 @@ var CONTACTS = [
       id: "contact-gh",
       category: "Kontak",
       title: "GitHub",
-      description: "https://github.com/Ummam19",
+      description: "https://github.com/thisisummam",
       keywords: ["github", "git", "kontak", "contact"],
       tags: ["Kontak", "GitHub"],
       template: "contact",
