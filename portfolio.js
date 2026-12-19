@@ -22,6 +22,7 @@
   ].map(ytItem);
 
   var REELS = [
+    "https://www.instagram.com/reel/DgXFh8JhOwq/",
     "https://www.instagram.com/reel/CwE1nZzNqsE/",
     "https://www.instagram.com/reel/C4F5fPOv1Ea/",
     "https://www.instagram.com/reel/C37l1N6PH4L/",
@@ -144,7 +145,7 @@
       id: "edu-uir",
       title: "Universitas Islam Riau",
       years: "2024–Present",
-      note: "Informatics Engineering – Multiplatform.",
+      note: "Informatics Engineering - Multiplatform.",
     },
   ];
 
@@ -170,12 +171,12 @@
       text: "Guru SMP (Mata Pelajaran: Informatika (VII), Intensive English (VII), Ibadah Syari'ah (IX), Morning Vocabs (VIII)), Guru Tahsin dan Tahfizh (VII), Fotografer, Videografer dan Video Editor.",
     },
     {
-      title: "Milad IT Fest 19 — Teknik Informatika Universitas Islam Riau",
+      title: "Milad IT Fest 19 - Teknik Informatika Universitas Islam Riau",
       meta: "2026 · Staff PDD",
       text: "Videografer dan Video Editor.",
     },
     {
-      title: "Informatic Familiarity Day 12 (IFAD 12) — Teknik Informatika Universitas Islam Riau",
+      title: "Informatic Familiarity Day 12 (IFAD 12) - Teknik Informatika Universitas Islam Riau",
       meta: "2027 · Staff PDD",
       text: "Videografer dan Video Editor.",
     },
@@ -198,7 +199,7 @@
 
   var CERTS = [
     {
-      title: "PKKMB Universitas Islam Riau — Angkatan 2024",
+      title: "PKKMB Universitas Islam Riau - Angkatan 2024",
       href: "https://drive.google.com/file/d/148P0EdY-T-HIHW-ugCxStu0dkwK41aG3/view?usp=sharing",
     },
     {
@@ -219,7 +220,7 @@
       href: "https://drive.google.com/file/d/1UldR2yfEtt9dYGOiF-LwWSN76fmvOo97/view?usp=sharing",
     },
     {
-      title: "Juara I MHQ Asrama Al-Munawwarah UIR 2026 — Cabang 1 Juz (Juz 1) Putra",
+      title: "Juara I MHQ Asrama Al-Munawwarah UIR 2026 - Cabang 1 Juz (Juz 1) Putra",
       href: "https://drive.google.com/file/d/1ELp815ytZpyXmDXsDDTyeGYtWiKrUn2L/view?usp=sharing",
     },
   ];
@@ -228,6 +229,7 @@
     { label: "Instagram", href: "https://www.instagram.com/thisisummam", note: "@thisisummam" },
     { label: "TikTok", href: "https://www.tiktok.com/@thisisummam", note: "@thisisummam" },
     { label: "YouTube", href: "https://www.youtube.com/@thisisummam", note: "@thisisummam" },
+    { label: "Roblox", href: "https://www.roblox.com/users/8646367450/profile", note: "roblox.com" },
   ];
 
 var CONTACTS = [
@@ -437,7 +439,7 @@ var CONTACTS = [
       category: "Hasil Karya",
       title: "Public Speaking",
       description: "Public speaking, 2024, 2022.",
-      keywords: ["public speaking", "speaking", "2022", "2024", "youtube", "instagram", "hasil karya"],
+      keywords: ["public speaking", "speaking", "2022", "2024", "youtube", "instagram", "hasil karya", "retorika"],
       tags: ["Hasil Karya", "Speaking"],
       template: "links",
       year: "2024, 2022",
@@ -447,8 +449,8 @@ var CONTACTS = [
       id: "work-web",
       category: "Hasil Karya",
       title: "Website Development",
-      description: "thisisummam — Treasure Collection. Batik Bujang.",
-      keywords: ["website", "web", "web development", "vercel", "hasil karya"].concat(prog),
+      description: "thisisummam - Treasure Collection. Batik Bujang.",
+      keywords: ["website", "web", "web development", "vercel", "hasil karya", "situs", "deploy"].concat(prog),
       tags: ["Hasil Karya", "Website"],
       template: "links",
       items: SITES,
@@ -456,7 +458,7 @@ var CONTACTS = [
     {
       id: "web-collection",
       category: "Hasil Karya",
-      title: "thisisummam — Treasure Collection",
+      title: "thisisummam - Treasure Collection",
       description: "Website.",
       keywords: ["website", "web", "vercel", "treasure", "collection", "thisisummam"].concat(prog),
       tags: ["Website"],
@@ -637,8 +639,8 @@ var CONTACTS = [
       id: "social",
       category: "Sosial",
       title: "Sosial",
-      description: "Instagram, TikTok, and YouTube.",
-      keywords: ["sosial", "social", "social media", "media sosial", "instagram", "tiktok", "youtube"],
+      description: "Instagram, TikTok, YouTube, and Roblox.",
+      keywords: ["sosial", "social", "social media", "media sosial", "instagram", "tiktok", "youtube", "roblox"],
       tags: ["Sosial"],
       template: "social",
       items: SOCIALS,
@@ -673,7 +675,17 @@ var CONTACTS = [
       template: "social",
       items: [SOCIALS[2]],
     },
-{
+    {
+      id: "social-rbx",
+      category: "Sosial",
+      title: "Roblox",
+      description: "roblox.com/users/8646367450/profile",
+      keywords: ["roblox", "akun", "profile", "profil", "sosial", "social"],
+      tags: ["Sosial", "Roblox"],
+      template: "social",
+      items: [SOCIALS[3]],
+    },
+    {
       id: "contact",
       category: "Kontak",
       title: "Kontak",
@@ -732,7 +744,8 @@ var CONTACTS = [
     { label: "Sosial", category: "Sosial", keywords: ["sosial", "social", "social media", "media sosial"] },
     { label: "Instagram", category: "Sosial", keywords: ["instagram", "ig"] },
     { label: "TikTok", category: "Sosial", keywords: ["tiktok"] },
-    { label: "YouTube", category: "Sosial", keywords: ["youtube", "channel"] },
+    { label: "YouTube", category: "Sosial", keywords: ["youtube", "channel", "akun"] },
+    { label: "Roblox", category: "Sosial", keywords: ["roblox", "game", "akun", "profile", "profil", "developer"] },
     { label: "Kontak", category: "Kontak", keywords: ["kontak", "contact", "hubungi"] },
     { label: "Email", category: "Kontak", keywords: ["email", "mail", "gmail"] },
     { label: "GitHub", category: "Kontak", keywords: ["github", "git"] },

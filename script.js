@@ -280,8 +280,8 @@
       '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M14 4c.4 2.4 1.8 4 4.2 4.3v2.4c-1.5 0-2.9-.5-4.2-1.4v6.2a5.6 5.6 0 1 1-5.6-5.6c.3 0 .7 0 1 .1v2.6a3 3 0 1 0 2.1 2.9V4H14z"/></svg>',
     YouTube:
       '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="6.5" width="18" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11 9.5v5l4.5-2.5L11 9.5z" fill="currentColor"/></svg>',
-    WhatsApp:
-      '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M6 18.5l.8-2.8A7.2 7.2 0 1 1 8.6 18L6 18.5z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M9.2 10.2c.2 1.6 1.8 3.2 3.4 3.6l1.1-.8c.2-.1.4 0 .5.2l.7 1.1c.1.2 0 .5-.2.6-.8.4-1.7.3-2.6-.2-1.2-.6-2.6-1.8-3.3-3.2-.4-.9-.4-1.8.1-2.5.1-.2.4-.2.6-.1l1 .6c.2.1.3.3.2.5l-.5.7z"/></svg>',
+    Roblox:
+      '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M6.87 3.12 L20.88 6.87 L17.13 20.88 L3.12 17.13 Z M10.44 9.31 L14.69 10.44 L13.56 14.69 L9.31 13.56 Z"/></svg>',
     Email:
       '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
     GitHub:
