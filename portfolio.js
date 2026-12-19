@@ -230,12 +230,11 @@
     { label: "YouTube", href: "https://www.youtube.com/@thisisummam", note: "@thisisummam" },
   ];
 
-  var CONTACTS = [
-    { label: "WhatsApp", href: "https://wa.me/6283851964300", note: "wa.me/6283851964300" },
+var CONTACTS = [
     {
       label: "Email",
-      href: "mailto:ummam.alkhair1965@gmail.com",
-      note: "ummam.alkhair1965@gmail.com",
+      href: "mailto:thisisumam.dev@gmail.com",
+      note: "thisisumam.dev@gmail.com",
     },
     { label: "GitHub", href: "https://github.com/Ummam19", note: "github.com/Ummam19" },
   ];
@@ -674,35 +673,25 @@
       template: "social",
       items: [SOCIALS[2]],
     },
-    {
+{
       id: "contact",
       category: "Kontak",
       title: "Kontak",
-      description: "WhatsApp, Email, and GitHub.",
-      keywords: ["kontak", "contact", "hubungi", "whatsapp", "email", "github"],
+      description: "Email and GitHub.",
+      keywords: ["kontak", "contact", "hubungi", "email", "github"],
       tags: ["Kontak"],
       template: "contact",
       items: CONTACTS,
     },
     {
-      id: "contact-wa",
-      category: "Kontak",
-      title: "WhatsApp",
-      description: "https://wa.me/6283851964300",
-      keywords: ["whatsapp", "wa", "kontak", "contact", "phone"],
-      tags: ["Kontak", "WhatsApp"],
-      template: "contact",
-      items: [CONTACTS[0]],
-    },
-    {
       id: "contact-email",
       category: "Kontak",
       title: "Email",
-      description: "ummam.alkhair1965@gmail.com",
+      description: "thisisumam.dev@gmail.com",
       keywords: ["email", "mail", "gmail", "kontak", "contact"],
       tags: ["Kontak", "Email"],
       template: "contact",
-      items: [CONTACTS[1]],
+      items: [CONTACTS[0]],
     },
     {
       id: "contact-gh",
@@ -712,7 +701,7 @@
       keywords: ["github", "git", "kontak", "contact"],
       tags: ["Kontak", "GitHub"],
       template: "contact",
-      items: [CONTACTS[2]],
+      items: [CONTACTS[1]],
     },
   ];
   
@@ -745,7 +734,6 @@
     { label: "TikTok", category: "Sosial", keywords: ["tiktok"] },
     { label: "YouTube", category: "Sosial", keywords: ["youtube", "channel"] },
     { label: "Kontak", category: "Kontak", keywords: ["kontak", "contact", "hubungi"] },
-    { label: "WhatsApp", category: "Kontak", keywords: ["whatsapp", "wa"] },
     { label: "Email", category: "Kontak", keywords: ["email", "mail", "gmail"] },
     { label: "GitHub", category: "Kontak", keywords: ["github", "git"] },
     { label: "RIMBA", category: "Hasil Karya", keywords: ["rimba", "voice chat"] },
